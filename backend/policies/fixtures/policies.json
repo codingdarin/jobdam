@@ -1,0 +1,112 @@
+[
+  {
+    "model": "policies.policy",
+    "pk": 1,
+    "fields": {
+      "policy_id": "R2024010100001",
+      "policy_name": "청년내일채움공제",
+      "policy_intro": "중소·중견기업 취업 청년의 자산형성을 지원하는 청년내일채움공제",
+      "support_detail": "2년형: 1,200만원, 3년형: 3,000만원 만기 지급",
+      "age_info": "만 15세 이상 ~ 만 34세 이하",
+      "policy_type": "취업지원",
+      "employment_status": "재직자",
+      "region": "전국",
+      "application_period_start": "2024-01-01",
+      "application_period_end": "2024-12-31",
+      "host_department": "고용노동부",
+      "reference_url": "https://www.work.go.kr/youngtomorrow",
+      "created_at": "2024-01-15T09:00:00Z",
+      "updated_at": "2024-01-15T09:00:00Z"
+    }
+  },
+  {
+    "model": "policies.policy",
+    "pk": 2,
+    "fields": {
+      "policy_id": "R2024020200002",
+      "policy_name": "청년도약계좌",
+      "policy_intro": "청년의 중장기 자산형성을 지원하는 정책금융상품",
+      "support_detail": "월 70만원 한도 납입 시 5년 만기 최대 5,000만원 지급",
+      "age_info": "만 19세 이상 ~ 만 34세 이하",
+      "policy_type": "생활지원",
+      "employment_status": "제한없음",
+      "region": "전국",
+      "application_period_start": "2024-02-01",
+      "application_period_end": "2024-12-31",
+      "host_department": "금융위원회",
+      "reference_url": "https://www.jump-account.kr",
+      "created_at": "2024-02-10T10:00:00Z",
+      "updated_at": "2024-02-10T10:00:00Z"
+    }
+  },
+  {
+    "model": "policies.policy",
+    "pk": 3,
+    "fields": {
+      "policy_id": "R2024030300003",
+      "policy_name": "경기청년복지포인트",
+      "policy_intro": "경기도 거주 청년에게 분기별 지역화폐 지급",
+      "support_detail": "분기당 25만원 (연 100만원) 지역화폐 지급",
+      "age_info": "만 19세 이상 ~ 만 24세 미만",
+      "policy_type": "생활지원",
+      "employment_status": "제한없음",
+      "region": "경기",
+      "application_period_start": "2024-03-01",
+      "application_period_end": "2024-12-31",
+      "host_department": "경기도",
+      "reference_url": "https://www.ggwpoint.kr",
+      "created_at": "2024-03-05T11:00:00Z",
+      "updated_at": "2024-03-05T11:00:00Z"
+    }
+  },
+  {
+    "model": "policies.job",
+    "pk": 1,
+    "fields": {
+      "job_id": "J2024120001",
+      "company_name": "(주)잡담테크",
+      "title": "백엔드 개발자 (Django/Python)",
+      "employment_type": "정규직",
+      "location": "서울 강남구",
+      "salary": "3500~4500",
+      "work_days": "주 5일 (월~금)",
+      "work_hours": "09:00 ~ 18:00",
+      "benefits": "4대보험, 연차, 명절휴가비, 중식 제공",
+      "job_description": "Django REST Framework 기반 백엔드 API 개발",
+      "required_experience": "신입~경력 3년",
+      "required_education": "대졸 이상",
+      "preferred_conditions": "Django, PostgreSQL, Git 사용 경험자 우대",
+      "application_method": "이메일 지원 (recruit@jobdam.com)",
+      "application_deadline": "2025-01-31",
+      "contact_info": "02-1234-5678",
+      "reference_url": "https://www.jobdam.com/recruit/1",
+      "created_at": "2024-12-01T14:00:00Z",
+      "updated_at": "2024-12-01T14:00:00Z"
+    }
+  },
+  {
+    "model": "policies.job",
+    "pk": 2,
+    "fields": {
+      "job_id": "J2024120002",
+      "company_name": "(주)프론트스튜디오",
+      "title": "프론트엔드 개발자 (React/Vue)",
+      "employment_type": "정규직",
+      "location": "경기 성남시",
+      "salary": "3000~4000",
+      "work_days": "주 5일 (월~금)",
+      "work_hours": "10:00 ~ 19:00",
+      "benefits": "4대보험, 연차, 재택근무 주 2회",
+      "job_description": "React 기반 웹 어플리케이션 개발",
+      "required_experience": "신입 가능",
+      "required_education": "대졸 이상",
+      "preferred_conditions": "React, TypeScript, Git 사용 경험자 우대",
+      "application_method": "홈페이지 지원",
+      "application_deadline": "2025-01-15",
+      "contact_info": "031-9876-5432",
+      "reference_url": "https://www.frontstudio.com/careers",
+      "created_at": "2024-12-05T15:30:00Z",
+      "updated_at": "2024-12-05T15:30:00Z"
+    }
+  }
+]

@@ -1,0 +1,191 @@
+/* assets/main.css */
+@font-face {
+    font-family: 'NanumSquareRound';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_two@1.0/NanumSquareRound.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Cafe24SuperMagic';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-2@1.0/Cafe24Supermagic-Regular-v1.0.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cafe24SuperMagic';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-2@1.0/Cafe24Supermagic-Bold-v1.0.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+:root {
+  --primary: #FF6B6B;
+  --secondary: #4ECDC4;
+  --success: #95E1D3;
+  --wall-gray: #6C7A89;
+  --paper-white: #FFF8E7;
+  --tip: #FFE66D;
+  --question: #A8DADC;
+  --success-story: #90EE90;
+  --review: #FFB6C1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'SchoolSafeBoardMarker', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cafe24SuperMagic', sans-serif;
+  font-weight: 700;
+}
+
+/* Bootstrap 커스터마이징 - 노트패드 버튼 스타일 */
+.btn-primary {
+  background:
+    linear-gradient(to right, #e74c3c 0px, #e74c3c 3px, transparent 3px, transparent 35px),
+    #fef9e7 !important;
+  border: 2.5px solid #333 !important;
+  color: #333 !important;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background:
+    linear-gradient(to right, #e74c3c 0px, #e74c3c 3px, transparent 3px, transparent 35px),
+    #fff9db !important;
+  border: 2.5px solid #333 !important;
+  color: #333 !important;
+}
+
+.btn-outline-primary {
+  background:
+    linear-gradient(to right, #e74c3c 0px, #e74c3c 3px, transparent 3px, transparent 35px),
+    #fef9e7 !important;
+  border: 2.5px solid #333 !important;
+  color: #333 !important;
+  font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+  background:
+    linear-gradient(to right, #e74c3c 0px, #e74c3c 3px, transparent 3px, transparent 35px),
+    #fff9db !important;
+  border: 2.5px solid #333 !important;
+  color: #333 !important;
+}
+
+/* 애니메이션 */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-20px);
+  }
+  60% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ===== 카툰 스타일 통일 ===== */
+
+/* 버튼 (노트패드 스타일 버튼 제외) */
+.btn-secondary, .btn-outline-secondary,
+.btn-danger, .btn-outline-danger,
+.btn-success, .btn-outline-success,
+.btn-warning, .btn-outline-warning,
+.btn-info, .btn-outline-info {
+  border: 2.5px solid #333 !important;
+  box-shadow: 4px 4px 0px #333;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover, .btn-outline-secondary:hover,
+.btn-danger:hover, .btn-outline-danger:hover,
+.btn-success:hover, .btn-outline-success:hover,
+.btn-warning:hover, .btn-outline-warning:hover,
+.btn-info:hover, .btn-outline-info:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #333;
+}
+
+.btn-secondary:active,
+.btn-danger:active,
+.btn-success:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px #333;
+}
+
+/* 카드 */
+.card {
+  border: 2.5px solid #333 !important;
+  box-shadow: 5px 5px 0px #333;
+}
+
+/* 입력 필드 */
+.form-control, .form-select {
+  border: 2px solid #333 !important;
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--secondary) !important;
+  box-shadow: 3px 3px 0px var(--secondary) !important;
+  outline: none;
+}
+
+.form-check-input {
+  border: 2px solid #333 !important;
+}
+
+.form-check-input:checked {
+  background-color: var(--secondary);
+  border-color: #333 !important;
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+}
+
+/* 모달 */
+.modal-content {
+  border: 3px solid #333 !important;
+  box-shadow: 8px 8px 0px #333;
+}
+
+/* 드롭다운 */
+.dropdown-menu {
+  border: 2.5px solid #333 !important;
+  box-shadow: 4px 4px 0px #333;
+}
+
+/* 배지 */
+.badge {
+  border: 2px solid #333;
+  box-shadow: 2px 2px 0px #333;
+}
+
+/* 네비바 */
+.navbar {
+  border-bottom: 3px solid #333 !important;
+  box-shadow: 0 4px 0px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,3228 @@
+[
+  {
+    "model": "community.post",
+    "pk": 1,
+    "fields": {
+      "user": 2,
+      "title": "Django REST Framework 처음 써보는데 질문있어요",
+      "content": "serializer와 view 연결하는 부분에서 막혔는데 조언 부탁드립니다. ModelSerializer 사용하면 되는건가요?",
+      "image": null,
+      "category": "question",
+      "created_at": "2024-12-10T10:30:00Z",
+      "updated_at": "2024-12-10T10:30:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 2,
+    "fields": {
+      "user": 3,
+      "title": "청년내일채움공제 신청 후기",
+      "content": "오늘 청년내일채움공제 신청했습니다! 서류 준비물이랑 절차 공유해요. 먼저 재직증명서가 필요하고, 온라인으로 신청 가능합니다.",
+      "image": null,
+      "category": "info",
+      "created_at": "2024-12-12T14:20:00Z",
+      "updated_at": "2024-12-12T14:20:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 3,
+    "fields": {
+      "user": 1,
+      "title": "[공지] 잡담 플랫폼 이용 가이드",
+      "content": "안녕하세요, 잡담 플랫폼을 방문해주셔서 감사합니다.\n\n경험치는 다음과 같이 획득할 수 있습니다:\n- 게시글 작성: +10 XP\n- 댓글 작성: +5 XP\n- 정책 북마크: +3 XP\n- 후기 작성: +15 XP\n\n망치 레벨이 올라가면 특별한 배지를 받을 수 있습니다!",
+      "image": null,
+      "category": "info",
+      "created_at": "2024-12-01T09:00:00Z",
+      "updated_at": "2024-12-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 4,
+    "fields": {
+      "user": 2,
+      "title": "신입 개발자 면접 경험 공유",
+      "content": "어제 백엔드 개발자 면접 봤어요. Django 프로젝트 포트폴리오 준비했던게 도움이 많이 됐습니다.\n\n질문 받았던 내용:\n1. REST API 설계 원칙\n2. N+1 쿼리 문제 해결 방법\n3. Django ORM vs Raw SQL\n4. 프로젝트 경험 설명\n\n면접관분들이 친절하셔서 긴장 풀고 답변할 수 있었어요!",
+      "image": null,
+      "category": "question",
+      "created_at": "2024-12-15T16:45:00Z",
+      "updated_at": "2024-12-15T16:45:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 5,
+    "fields": {
+      "user": 5,
+      "title": "🎉 드디어 취업 성공했습니다!",
+      "content": "3개월간의 구직 활동 끝에 드디어 취업에 성공했습니다!\n\n도움이 되었던 것들:\n- 청년취업성공패키지 프로그램\n- K-디지털 트레이닝 교육 수료\n- 잡담 커뮤니티의 조언들\n\n포기하지 않고 꾸준히 준비하시면 좋은 결과 있으실 거예요. 화이팅!",
+      "image": null,
+      "category": "success",
+      "created_at": "2024-12-18T11:30:00Z",
+      "updated_at": "2024-12-18T11:30:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 6,
+    "fields": {
+      "user": 4,
+      "title": "경력단절 후 재취업 준비 중인데요",
+      "content": "5년 경력단절 후 다시 일을 시작하려고 합니다.\n\n경력단절여성 대상 정책들을 찾아보니 생각보다 많더라고요.\n특히 직업훈련 프로그램이 도움이 될 것 같아요.\n\n같은 상황에 계신 분들, 함께 정보 공유해요!",
+      "image": null,
+      "category": "info",
+      "created_at": "2024-12-20T09:15:00Z",
+      "updated_at": "2024-12-20T09:15:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 1,
+    "fields": {
+      "post": 1,
+      "user": 1,
+      "content": "ModelSerializer 맞아요! 모델 클래스와 연결하고 fields에 필요한 필드만 지정하면 됩니다. 공식 문서 참고하시면 좋아요.",
+      "created_at": "2024-12-10T11:15:00Z",
+      "updated_at": "2024-12-10T11:15:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 2,
+    "fields": {
+      "post": 1,
+      "user": 3,
+      "content": "저도 처음엔 헷갈렸는데, Meta 클래스 활용하면 편해요!",
+      "created_at": "2024-12-10T12:00:00Z",
+      "updated_at": "2024-12-10T12:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 3,
+    "fields": {
+      "post": 2,
+      "user": 2,
+      "content": "유용한 정보 감사합니다! 저도 신청해봐야겠네요.",
+      "created_at": "2024-12-12T15:30:00Z",
+      "updated_at": "2024-12-12T15:30:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 4,
+    "fields": {
+      "post": 4,
+      "user": 3,
+      "content": "면접 후기 너무 도움됐어요! 저도 포트폴리오 더 보강해야겠습니다.",
+      "created_at": "2024-12-15T18:00:00Z",
+      "updated_at": "2024-12-15T18:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 5,
+    "fields": {
+      "post": 5,
+      "user": 2,
+      "content": "축하드려요! 정말 대단하십니다 🎉",
+      "created_at": "2024-12-18T12:00:00Z",
+      "updated_at": "2024-12-18T12:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 6,
+    "fields": {
+      "post": 5,
+      "user": 4,
+      "content": "저도 힘이 나네요. 축하드립니다!",
+      "created_at": "2024-12-18T13:20:00Z",
+      "updated_at": "2024-12-18T13:20:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 7,
+    "fields": {
+      "post": 6,
+      "user": 1,
+      "content": "경력단절여성 대상 정책 중에 '새일센터' 프로그램 추천드려요!",
+      "created_at": "2024-12-20T10:30:00Z",
+      "updated_at": "2024-12-20T10:30:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 8,
+    "fields": {
+      "post": 6,
+      "user": 5,
+      "content": "화이팅입니다! 저도 비슷한 상황이었는데 정책 지원 받으면서 많이 도움됐어요.",
+      "created_at": "2024-12-20T11:45:00Z",
+      "updated_at": "2024-12-20T11:45:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 7,
+    "fields": {
+      "user": 1,
+      "title": "대기업 최종 합격! #1",
+      "content": "청년내일채움공제와 K-디지털 트레이닝 프로그램을 활용했고, 결과가 좋았습니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 119,
+      "created_at": "2024-06-03T03:04:00Z",
+      "updated_at": "2024-06-03T03:04:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 8,
+    "fields": {
+      "user": 2,
+      "title": "청년정책 덕분에 취업했어요 #2",
+      "content": "청년내일채움공제와 K-디지털 트레이닝 프로그램을 활용했고, 결과가 좋았습니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 4,
+      "created_at": "2024-06-05T04:56:00Z",
+      "updated_at": "2024-06-05T04:56:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 9,
+    "fields": {
+      "user": 4,
+      "title": "중소기업 취업 후 3개월 후기 #3",
+      "content": "면접 준비하면서 이 커뮤니티에서 많은 도움 받았습니다. 감사합니다!",
+      "image": null,
+      "category": "success",
+      "view_count": 196,
+      "created_at": "2024-06-07T15:22:00Z",
+      "updated_at": "2024-06-07T15:22:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 10,
+    "fields": {
+      "user": 4,
+      "title": "6개월 만에 취업 성공! #4",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 121,
+      "created_at": "2024-06-09T18:38:00Z",
+      "updated_at": "2024-06-09T18:38:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 11,
+    "fields": {
+      "user": 2,
+      "title": "경력 기술서 작성법 #5",
+      "content": "이 부분이 가장 어렵네요. 어떻게 접근하면 좋을까요?",
+      "image": null,
+      "category": "question",
+      "view_count": 76,
+      "created_at": "2024-06-11T01:04:00Z",
+      "updated_at": "2024-06-11T01:04:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 12,
+    "fields": {
+      "user": 5,
+      "title": "스타트업 입사 후기 #6",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 66,
+      "created_at": "2024-06-13T01:51:00Z",
+      "updated_at": "2024-06-13T01:51:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 13,
+    "fields": {
+      "user": 4,
+      "title": "IT 개발자 로드맵 #7",
+      "content": "신청 방법과 필요 서류, 주의사항 등을 정리했습니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 123,
+      "created_at": "2024-06-15T13:34:00Z",
+      "updated_at": "2024-06-15T13:34:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 14,
+    "fields": {
+      "user": 2,
+      "title": "Git 사용법 문의 #8",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 6,
+      "created_at": "2024-06-17T13:41:00Z",
+      "updated_at": "2024-06-17T13:41:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 15,
+    "fields": {
+      "user": 2,
+      "title": "K-디지털 트레이닝 후기 #9",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 129,
+      "created_at": "2024-06-19T00:38:00Z",
+      "updated_at": "2024-06-19T00:38:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 16,
+    "fields": {
+      "user": 3,
+      "title": "K-디지털 트레이닝 후기 #10",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 149,
+      "created_at": "2024-06-21T07:02:00Z",
+      "updated_at": "2024-06-21T07:02:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 17,
+    "fields": {
+      "user": 5,
+      "title": "프론트엔드 학습 순서 #11",
+      "content": "최근에 알게 된 유용한 정보 공유합니다. 도움이 되길 바래요.",
+      "image": null,
+      "category": "info",
+      "view_count": 21,
+      "created_at": "2024-06-23T17:23:00Z",
+      "updated_at": "2024-06-23T17:23:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 18,
+    "fields": {
+      "user": 3,
+      "title": "기술면접 대비 방법 #12",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 71,
+      "created_at": "2024-06-25T14:19:00Z",
+      "updated_at": "2024-06-25T14:19:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 19,
+    "fields": {
+      "user": 2,
+      "title": "Django REST API 질문 #13",
+      "content": "처음 준비하는데 어떤 점을 중점적으로 준비해야 할까요? 조언 부탁드립니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 104,
+      "created_at": "2024-06-27T01:31:00Z",
+      "updated_at": "2024-06-27T01:31:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 20,
+    "fields": {
+      "user": 4,
+      "title": "백엔드 개발 시작하기 #14",
+      "content": "최근에 알게 된 유용한 정보 공유합니다. 도움이 되길 바래요.",
+      "image": null,
+      "category": "info",
+      "view_count": 160,
+      "created_at": "2024-06-29T00:00:00Z",
+      "updated_at": "2024-06-29T00:00:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 21,
+    "fields": {
+      "user": 4,
+      "title": "첫 출근 후기 공유합니다 #15",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 74,
+      "created_at": "2024-07-01T15:20:00Z",
+      "updated_at": "2024-07-01T15:20:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 22,
+    "fields": {
+      "user": 1,
+      "title": "백엔드 개발 시작하기 #16",
+      "content": "최근에 알게 된 유용한 정보 공유합니다. 도움이 되길 바래요.",
+      "image": null,
+      "category": "info",
+      "view_count": 119,
+      "created_at": "2024-07-03T04:21:00Z",
+      "updated_at": "2024-07-03T04:21:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 23,
+    "fields": {
+      "user": 2,
+      "title": "Django REST API 질문 #17",
+      "content": "실무자분들의 조언이 필요합니다. 댓글 부탁드려요.",
+      "image": null,
+      "category": "question",
+      "view_count": 71,
+      "created_at": "2024-07-05T05:13:00Z",
+      "updated_at": "2024-07-05T05:13:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 24,
+    "fields": {
+      "user": 1,
+      "title": "국비지원 교육 후기 #18",
+      "content": "직접 경험하고 정리한 내용입니다. 참고하세요.",
+      "image": null,
+      "category": "info",
+      "view_count": 6,
+      "created_at": "2024-07-07T06:50:00Z",
+      "updated_at": "2024-07-07T06:50:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 25,
+    "fields": {
+      "user": 2,
+      "title": "K-디지털 트레이닝 후기 #19",
+      "content": "모르시는 분들을 위해 상세히 설명드립니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 87,
+      "created_at": "2024-07-09T03:48:00Z",
+      "updated_at": "2024-07-09T03:48:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 26,
+    "fields": {
+      "user": 3,
+      "title": "이력서 작성 팁 부탁드립니다 #20",
+      "content": "같은 고민 하시는 분들 계시면 의견 나눠요.",
+      "image": null,
+      "category": "question",
+      "view_count": 36,
+      "created_at": "2024-07-11T00:55:00Z",
+      "updated_at": "2024-07-11T00:55:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 27,
+    "fields": {
+      "user": 4,
+      "title": "풀스택 개발자 되는 법 #21",
+      "content": "신청 방법과 필요 서류, 주의사항 등을 정리했습니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 83,
+      "created_at": "2024-07-13T23:47:00Z",
+      "updated_at": "2024-07-13T23:47:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 28,
+    "fields": {
+      "user": 3,
+      "title": "면접 5번 만에 합격했어요 #22",
+      "content": "포기하지 않고 계속 노력한 결과 좋은 회사에 입사하게 되었습니다. 여러분도 힘내세요!",
+      "image": null,
+      "category": "success",
+      "view_count": 5,
+      "created_at": "2024-07-15T04:33:00Z",
+      "updated_at": "2024-07-15T04:33:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 29,
+    "fields": {
+      "user": 1,
+      "title": "프론트엔드 학습 순서 #23",
+      "content": "모르시는 분들을 위해 상세히 설명드립니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 193,
+      "created_at": "2024-07-17T12:14:00Z",
+      "updated_at": "2024-07-17T12:14:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 30,
+    "fields": {
+      "user": 1,
+      "title": "백엔드 개발 시작하기 #24",
+      "content": "직접 경험하고 정리한 내용입니다. 참고하세요.",
+      "image": null,
+      "category": "info",
+      "view_count": 135,
+      "created_at": "2024-07-19T08:37:00Z",
+      "updated_at": "2024-07-19T08:37:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 31,
+    "fields": {
+      "user": 5,
+      "title": "2024년 청년정책 정리 #25",
+      "content": "신청 방법과 필요 서류, 주의사항 등을 정리했습니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 79,
+      "created_at": "2024-07-21T09:30:00Z",
+      "updated_at": "2024-07-21T09:30:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 32,
+    "fields": {
+      "user": 2,
+      "title": "Docker 배포 문의 #26",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 2,
+      "created_at": "2024-07-23T16:35:00Z",
+      "updated_at": "2024-07-23T16:35:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 33,
+    "fields": {
+      "user": 5,
+      "title": "자기소개서 피드백 요청 #27",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 15,
+      "created_at": "2024-07-25T14:04:00Z",
+      "updated_at": "2024-07-25T14:04:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 34,
+    "fields": {
+      "user": 4,
+      "title": "Django REST API 질문 #28",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 26,
+      "created_at": "2024-07-27T10:25:00Z",
+      "updated_at": "2024-07-27T10:25:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 35,
+    "fields": {
+      "user": 5,
+      "title": "6개월 만에 취업 성공! #29",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 80,
+      "created_at": "2024-07-29T01:41:00Z",
+      "updated_at": "2024-07-29T01:41:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 36,
+    "fields": {
+      "user": 5,
+      "title": "청년정책 덕분에 취업했어요 #30",
+      "content": "포기하지 않고 계속 노력한 결과 좋은 회사에 입사하게 되었습니다. 여러분도 힘내세요!",
+      "image": null,
+      "category": "success",
+      "view_count": 122,
+      "created_at": "2024-07-31T23:56:00Z",
+      "updated_at": "2024-07-31T23:56:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 37,
+    "fields": {
+      "user": 5,
+      "title": "청년수당 신청 가이드 #31",
+      "content": "최근에 알게 된 유용한 정보 공유합니다. 도움이 되길 바래요.",
+      "image": null,
+      "category": "info",
+      "view_count": 164,
+      "created_at": "2024-08-02T13:13:00Z",
+      "updated_at": "2024-08-02T13:13:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 38,
+    "fields": {
+      "user": 1,
+      "title": "면접 5번 만에 합격했어요 #32",
+      "content": "포기하지 않고 계속 노력한 결과 좋은 회사에 입사하게 되었습니다. 여러분도 힘내세요!",
+      "image": null,
+      "category": "success",
+      "view_count": 127,
+      "created_at": "2024-08-04T14:48:00Z",
+      "updated_at": "2024-08-04T14:48:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 39,
+    "fields": {
+      "user": 4,
+      "title": "신입/경력 차이점 #33",
+      "content": "실무자분들의 조언이 필요합니다. 댓글 부탁드려요.",
+      "image": null,
+      "category": "question",
+      "view_count": 127,
+      "created_at": "2024-08-06T06:24:00Z",
+      "updated_at": "2024-08-06T06:24:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 40,
+    "fields": {
+      "user": 5,
+      "title": "신입/경력 차이점 #34",
+      "content": "같은 고민 하시는 분들 계시면 의견 나눠요.",
+      "image": null,
+      "category": "question",
+      "view_count": 73,
+      "created_at": "2024-08-08T04:41:00Z",
+      "updated_at": "2024-08-08T04:41:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 41,
+    "fields": {
+      "user": 4,
+      "title": "청년정책 덕분에 취업했어요 #35",
+      "content": "청년내일채움공제와 K-디지털 트레이닝 프로그램을 활용했고, 결과가 좋았습니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 6,
+      "created_at": "2024-08-10T11:58:00Z",
+      "updated_at": "2024-08-10T11:58:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 42,
+    "fields": {
+      "user": 1,
+      "title": "무료 교육 프로그램 추천 #36",
+      "content": "직접 경험하고 정리한 내용입니다. 참고하세요.",
+      "image": null,
+      "category": "info",
+      "view_count": 186,
+      "created_at": "2024-08-12T05:53:00Z",
+      "updated_at": "2024-08-12T05:53:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 43,
+    "fields": {
+      "user": 3,
+      "title": "K-디지털 트레이닝 후기 #37",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 149,
+      "created_at": "2024-08-14T01:51:00Z",
+      "updated_at": "2024-08-14T01:51:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 44,
+    "fields": {
+      "user": 5,
+      "title": "Docker 배포 문의 #38",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 69,
+      "created_at": "2024-08-16T19:00:00Z",
+      "updated_at": "2024-08-16T19:00:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 45,
+    "fields": {
+      "user": 2,
+      "title": "드디어 취업 성공했습니다! #39",
+      "content": "오랜 구직 활동 끝에 드디어 취업에 성공했습니다. 청년취업 정책과 교육 프로그램이 큰 도움이 되었어요.",
+      "image": null,
+      "category": "success",
+      "view_count": 98,
+      "created_at": "2024-08-18T11:14:00Z",
+      "updated_at": "2024-08-18T11:14:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 46,
+    "fields": {
+      "user": 3,
+      "title": "6개월 만에 취업 성공! #40",
+      "content": "오랜 구직 활동 끝에 드디어 취업에 성공했습니다. 청년취업 정책과 교육 프로그램이 큰 도움이 되었어요.",
+      "image": null,
+      "category": "success",
+      "view_count": 86,
+      "created_at": "2024-08-20T13:32:00Z",
+      "updated_at": "2024-08-20T13:32:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 47,
+    "fields": {
+      "user": 4,
+      "title": "드디어 취업 성공했습니다! #41",
+      "content": "청년내일채움공제와 K-디지털 트레이닝 프로그램을 활용했고, 결과가 좋았습니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 58,
+      "created_at": "2024-08-22T23:21:00Z",
+      "updated_at": "2024-08-22T23:21:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 48,
+    "fields": {
+      "user": 2,
+      "title": "프론트엔드 학습 순서 #42",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 163,
+      "created_at": "2024-08-24T16:38:00Z",
+      "updated_at": "2024-08-24T16:38:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 49,
+    "fields": {
+      "user": 3,
+      "title": "청년정책 덕분에 취업했어요 #43",
+      "content": "오랜 구직 활동 끝에 드디어 취업에 성공했습니다. 청년취업 정책과 교육 프로그램이 큰 도움이 되었어요.",
+      "image": null,
+      "category": "success",
+      "view_count": 106,
+      "created_at": "2024-08-26T16:20:00Z",
+      "updated_at": "2024-08-26T16:20:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 50,
+    "fields": {
+      "user": 2,
+      "title": "2024년 청년정책 정리 #44",
+      "content": "신청 방법과 필요 서류, 주의사항 등을 정리했습니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 91,
+      "created_at": "2024-08-28T06:47:00Z",
+      "updated_at": "2024-08-28T06:47:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 51,
+    "fields": {
+      "user": 1,
+      "title": "일자리 박람회 정보 #45",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 199,
+      "created_at": "2024-08-30T13:20:00Z",
+      "updated_at": "2024-08-30T13:20:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 52,
+    "fields": {
+      "user": 2,
+      "title": "기술면접 대비 방법 #46",
+      "content": "실무자분들의 조언이 필요합니다. 댓글 부탁드려요.",
+      "image": null,
+      "category": "question",
+      "view_count": 114,
+      "created_at": "2024-09-01T15:04:00Z",
+      "updated_at": "2024-09-01T15:04:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 53,
+    "fields": {
+      "user": 1,
+      "title": "공기업 최종 합격 후기 #47",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 52,
+      "created_at": "2024-09-03T12:01:00Z",
+      "updated_at": "2024-09-03T12:01:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 54,
+    "fields": {
+      "user": 3,
+      "title": "일자리 박람회 정보 #48",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 47,
+      "created_at": "2024-09-05T09:00:00Z",
+      "updated_at": "2024-09-05T09:00:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 55,
+    "fields": {
+      "user": 1,
+      "title": "무료 교육 프로그램 추천 #49",
+      "content": "직접 경험하고 정리한 내용입니다. 참고하세요.",
+      "image": null,
+      "category": "info",
+      "view_count": 67,
+      "created_at": "2024-09-07T14:17:00Z",
+      "updated_at": "2024-09-07T14:17:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 56,
+    "fields": {
+      "user": 1,
+      "title": "청년취업아카데미 정보 #50",
+      "content": "신청 방법과 필요 서류, 주의사항 등을 정리했습니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 163,
+      "created_at": "2024-09-09T16:38:00Z",
+      "updated_at": "2024-09-09T16:38:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 57,
+    "fields": {
+      "user": 5,
+      "title": "자기소개서 피드백 요청 #51",
+      "content": "이 부분이 가장 어렵네요. 어떻게 접근하면 좋을까요?",
+      "image": null,
+      "category": "question",
+      "view_count": 95,
+      "created_at": "2024-09-11T21:26:00Z",
+      "updated_at": "2024-09-11T21:26:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 58,
+    "fields": {
+      "user": 3,
+      "title": "일자리 박람회 정보 #52",
+      "content": "직접 경험하고 정리한 내용입니다. 참고하세요.",
+      "image": null,
+      "category": "info",
+      "view_count": 56,
+      "created_at": "2024-09-13T04:45:00Z",
+      "updated_at": "2024-09-13T04:45:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 59,
+    "fields": {
+      "user": 5,
+      "title": "2024년 청년정책 정리 #53",
+      "content": "모르시는 분들을 위해 상세히 설명드립니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 173,
+      "created_at": "2024-09-15T03:58:00Z",
+      "updated_at": "2024-09-15T03:58:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 60,
+    "fields": {
+      "user": 5,
+      "title": "경력직 이직 성공 경험담 #54",
+      "content": "면접 준비하면서 이 커뮤니티에서 많은 도움 받았습니다. 감사합니다!",
+      "image": null,
+      "category": "success",
+      "view_count": 161,
+      "created_at": "2024-09-17T09:40:00Z",
+      "updated_at": "2024-09-17T09:40:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 61,
+    "fields": {
+      "user": 5,
+      "title": "프론트엔드 학습 순서 #55",
+      "content": "최근에 알게 된 유용한 정보 공유합니다. 도움이 되길 바래요.",
+      "image": null,
+      "category": "info",
+      "view_count": 156,
+      "created_at": "2024-09-19T03:31:00Z",
+      "updated_at": "2024-09-19T03:31:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 62,
+    "fields": {
+      "user": 4,
+      "title": "청년정책 덕분에 취업했어요 #56",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 112,
+      "created_at": "2024-09-21T02:36:00Z",
+      "updated_at": "2024-09-21T02:36:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 63,
+    "fields": {
+      "user": 3,
+      "title": "스타트업 입사 후기 #57",
+      "content": "포기하지 않고 계속 노력한 결과 좋은 회사에 입사하게 되었습니다. 여러분도 힘내세요!",
+      "image": null,
+      "category": "success",
+      "view_count": 106,
+      "created_at": "2024-09-23T11:05:00Z",
+      "updated_at": "2024-09-23T11:05:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 64,
+    "fields": {
+      "user": 2,
+      "title": "고용센터 이용 팁 #58",
+      "content": "모르시는 분들을 위해 상세히 설명드립니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 156,
+      "created_at": "2024-09-25T21:11:00Z",
+      "updated_at": "2024-09-25T21:11:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 65,
+    "fields": {
+      "user": 2,
+      "title": "청년취업아카데미 정보 #59",
+      "content": "최근에 알게 된 유용한 정보 공유합니다. 도움이 되길 바래요.",
+      "image": null,
+      "category": "info",
+      "view_count": 128,
+      "created_at": "2024-09-27T11:36:00Z",
+      "updated_at": "2024-09-27T11:36:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 66,
+    "fields": {
+      "user": 2,
+      "title": "중소기업 취업 후 3개월 후기 #60",
+      "content": "청년내일채움공제와 K-디지털 트레이닝 프로그램을 활용했고, 결과가 좋았습니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 140,
+      "created_at": "2024-09-29T02:21:00Z",
+      "updated_at": "2024-09-29T02:21:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 67,
+    "fields": {
+      "user": 5,
+      "title": "백엔드 개발 시작하기 #61",
+      "content": "최근에 알게 된 유용한 정보 공유합니다. 도움이 되길 바래요.",
+      "image": null,
+      "category": "info",
+      "view_count": 123,
+      "created_at": "2024-10-01T03:43:00Z",
+      "updated_at": "2024-10-01T03:43:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 68,
+    "fields": {
+      "user": 2,
+      "title": "Git 사용법 문의 #62",
+      "content": "처음 준비하는데 어떤 점을 중점적으로 준비해야 할까요? 조언 부탁드립니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 135,
+      "created_at": "2024-10-03T23:35:00Z",
+      "updated_at": "2024-10-03T23:35:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 69,
+    "fields": {
+      "user": 4,
+      "title": "청년수당 신청 가이드 #63",
+      "content": "최근에 알게 된 유용한 정보 공유합니다. 도움이 되길 바래요.",
+      "image": null,
+      "category": "info",
+      "view_count": 121,
+      "created_at": "2024-10-05T16:03:00Z",
+      "updated_at": "2024-10-05T16:03:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 70,
+    "fields": {
+      "user": 4,
+      "title": "풀스택 개발자 되는 법 #64",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 168,
+      "created_at": "2024-10-07T07:28:00Z",
+      "updated_at": "2024-10-07T07:28:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 71,
+    "fields": {
+      "user": 4,
+      "title": "K-디지털 트레이닝 후기 #65",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 27,
+      "created_at": "2024-10-09T13:00:00Z",
+      "updated_at": "2024-10-09T13:00:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 72,
+    "fields": {
+      "user": 2,
+      "title": "기술면접 대비 방법 #66",
+      "content": "이 부분이 가장 어렵네요. 어떻게 접근하면 좋을까요?",
+      "image": null,
+      "category": "question",
+      "view_count": 144,
+      "created_at": "2024-10-11T06:43:00Z",
+      "updated_at": "2024-10-11T06:43:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 73,
+    "fields": {
+      "user": 1,
+      "title": "AWS 배포 질문 #67",
+      "content": "처음 준비하는데 어떤 점을 중점적으로 준비해야 할까요? 조언 부탁드립니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 111,
+      "created_at": "2024-10-13T18:04:00Z",
+      "updated_at": "2024-10-13T18:04:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 74,
+    "fields": {
+      "user": 3,
+      "title": "드디어 취업 성공했습니다! #68",
+      "content": "포기하지 않고 계속 노력한 결과 좋은 회사에 입사하게 되었습니다. 여러분도 힘내세요!",
+      "image": null,
+      "category": "success",
+      "view_count": 180,
+      "created_at": "2024-10-15T15:21:00Z",
+      "updated_at": "2024-10-15T15:21:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 75,
+    "fields": {
+      "user": 2,
+      "title": "면접 준비 어떻게 하셨나요? #69",
+      "content": "실무자분들의 조언이 필요합니다. 댓글 부탁드려요.",
+      "image": null,
+      "category": "question",
+      "view_count": 10,
+      "created_at": "2024-10-17T15:34:00Z",
+      "updated_at": "2024-10-17T15:34:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 76,
+    "fields": {
+      "user": 3,
+      "title": "인성면접 예상 질문 #70",
+      "content": "처음 준비하는데 어떤 점을 중점적으로 준비해야 할까요? 조언 부탁드립니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 139,
+      "created_at": "2024-10-19T03:22:00Z",
+      "updated_at": "2024-10-19T03:22:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 9,
+    "fields": {
+      "post": 46,
+      "user": 4,
+      "content": "저도 곧 시작해보려고 합니다",
+      "created_at": "2024-10-01T23:00:00Z",
+      "updated_at": "2024-10-01T23:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 10,
+    "fields": {
+      "post": 43,
+      "user": 2,
+      "content": "완전 공감합니다",
+      "created_at": "2024-06-26T19:00:00Z",
+      "updated_at": "2024-06-26T19:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 11,
+    "fields": {
+      "post": 75,
+      "user": 1,
+      "content": "꼭 한번 시도해보겠습니다",
+      "created_at": "2024-07-07T09:00:00Z",
+      "updated_at": "2024-07-07T09:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 12,
+    "fields": {
+      "post": 64,
+      "user": 2,
+      "content": "유용한 내용이네요",
+      "created_at": "2024-07-27T16:00:00Z",
+      "updated_at": "2024-07-27T16:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 13,
+    "fields": {
+      "post": 48,
+      "user": 2,
+      "content": "저도 해봐야겠어요",
+      "created_at": "2024-09-19T10:00:00Z",
+      "updated_at": "2024-09-19T10:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 14,
+    "fields": {
+      "post": 44,
+      "user": 4,
+      "content": "저도 해봐야겠어요",
+      "created_at": "2024-06-11T22:00:00Z",
+      "updated_at": "2024-06-11T22:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 15,
+    "fields": {
+      "post": 14,
+      "user": 2,
+      "content": "저도 도움이 많이 됐어요",
+      "created_at": "2024-10-08T21:00:00Z",
+      "updated_at": "2024-10-08T21:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 16,
+    "fields": {
+      "post": 43,
+      "user": 4,
+      "content": "참고할게요",
+      "created_at": "2024-08-01T17:00:00Z",
+      "updated_at": "2024-08-01T17:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 17,
+    "fields": {
+      "post": 42,
+      "user": 3,
+      "content": "실제로 도움이 많이 될 것 같습니다",
+      "created_at": "2024-07-18T05:00:00Z",
+      "updated_at": "2024-07-18T05:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 18,
+    "fields": {
+      "post": 29,
+      "user": 4,
+      "content": "공유해주셔서 감사합니다",
+      "created_at": "2024-07-02T08:00:00Z",
+      "updated_at": "2024-07-02T08:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 19,
+    "fields": {
+      "post": 22,
+      "user": 2,
+      "content": "저도 해봐야겠어요",
+      "created_at": "2024-09-09T23:00:00Z",
+      "updated_at": "2024-09-09T23:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 20,
+    "fields": {
+      "post": 10,
+      "user": 2,
+      "content": "축하드려요!",
+      "created_at": "2024-08-14T18:00:00Z",
+      "updated_at": "2024-08-14T18:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 21,
+    "fields": {
+      "post": 30,
+      "user": 1,
+      "content": "화이팅입니다!",
+      "created_at": "2024-08-26T16:00:00Z",
+      "updated_at": "2024-08-26T16:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 22,
+    "fields": {
+      "post": 1,
+      "user": 1,
+      "content": "이 부분이 중요한 것 같아요",
+      "created_at": "2024-07-24T05:00:00Z",
+      "updated_at": "2024-07-24T05:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 23,
+    "fields": {
+      "post": 18,
+      "user": 1,
+      "content": "같은 상황인데 힘이 나네요",
+      "created_at": "2024-07-15T08:00:00Z",
+      "updated_at": "2024-07-15T08:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 24,
+    "fields": {
+      "post": 17,
+      "user": 1,
+      "content": "저도 해봐야겠어요",
+      "created_at": "2024-10-07T02:00:00Z",
+      "updated_at": "2024-10-07T02:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 25,
+    "fields": {
+      "post": 21,
+      "user": 5,
+      "content": "공유해주셔서 감사합니다",
+      "created_at": "2024-09-05T09:00:00Z",
+      "updated_at": "2024-09-05T09:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 26,
+    "fields": {
+      "post": 8,
+      "user": 1,
+      "content": "혹시 더 자세히 설명해주실 수 있나요?",
+      "created_at": "2024-10-12T20:00:00Z",
+      "updated_at": "2024-10-12T20:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 27,
+    "fields": {
+      "post": 67,
+      "user": 4,
+      "content": "꼭 한번 시도해보겠습니다",
+      "created_at": "2024-07-10T10:00:00Z",
+      "updated_at": "2024-07-10T10:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 28,
+    "fields": {
+      "post": 15,
+      "user": 1,
+      "content": "저도 곧 시작해보려고 합니다",
+      "created_at": "2024-08-09T13:00:00Z",
+      "updated_at": "2024-08-09T13:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 29,
+    "fields": {
+      "post": 56,
+      "user": 1,
+      "content": "정말 유익한 정보예요",
+      "created_at": "2024-08-13T23:00:00Z",
+      "updated_at": "2024-08-13T23:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 30,
+    "fields": {
+      "post": 76,
+      "user": 5,
+      "content": "저도 도움이 많이 됐어요",
+      "created_at": "2024-09-07T14:00:00Z",
+      "updated_at": "2024-09-07T14:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 31,
+    "fields": {
+      "post": 25,
+      "user": 5,
+      "content": "참고할게요",
+      "created_at": "2024-08-14T21:00:00Z",
+      "updated_at": "2024-08-14T21:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 32,
+    "fields": {
+      "post": 15,
+      "user": 2,
+      "content": "완전 공감합니다",
+      "created_at": "2024-07-15T06:00:00Z",
+      "updated_at": "2024-07-15T06:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 33,
+    "fields": {
+      "post": 2,
+      "user": 2,
+      "content": "유용한 내용이네요",
+      "created_at": "2024-07-27T19:00:00Z",
+      "updated_at": "2024-07-27T19:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 34,
+    "fields": {
+      "post": 65,
+      "user": 5,
+      "content": "혹시 더 자세히 설명해주실 수 있나요?",
+      "created_at": "2024-06-26T17:00:00Z",
+      "updated_at": "2024-06-26T17:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 35,
+    "fields": {
+      "post": 66,
+      "user": 3,
+      "content": "이 부분이 중요한 것 같아요",
+      "created_at": "2024-08-17T22:00:00Z",
+      "updated_at": "2024-08-17T22:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 36,
+    "fields": {
+      "post": 4,
+      "user": 3,
+      "content": "같은 상황인데 힘이 나네요",
+      "created_at": "2024-07-10T14:00:00Z",
+      "updated_at": "2024-07-10T14:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 37,
+    "fields": {
+      "post": 32,
+      "user": 1,
+      "content": "유용한 내용이네요",
+      "created_at": "2024-10-19T20:00:00Z",
+      "updated_at": "2024-10-19T20:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 38,
+    "fields": {
+      "post": 68,
+      "user": 5,
+      "content": "혹시 더 자세히 설명해주실 수 있나요?",
+      "created_at": "2024-08-15T21:00:00Z",
+      "updated_at": "2024-08-15T21:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 39,
+    "fields": {
+      "post": 71,
+      "user": 1,
+      "content": "화이팅입니다!",
+      "created_at": "2024-07-01T11:00:00Z",
+      "updated_at": "2024-07-01T11:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 40,
+    "fields": {
+      "post": 19,
+      "user": 3,
+      "content": "같은 상황인데 힘이 나네요",
+      "created_at": "2024-08-02T11:00:00Z",
+      "updated_at": "2024-08-02T11:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 41,
+    "fields": {
+      "post": 31,
+      "user": 3,
+      "content": "좋은 정보 감사합니다!",
+      "created_at": "2024-08-27T11:00:00Z",
+      "updated_at": "2024-08-27T11:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 42,
+    "fields": {
+      "post": 25,
+      "user": 3,
+      "content": "참고할게요",
+      "created_at": "2024-07-09T20:00:00Z",
+      "updated_at": "2024-07-09T20:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 43,
+    "fields": {
+      "post": 33,
+      "user": 3,
+      "content": "실제로 도움이 많이 될 것 같습니다",
+      "created_at": "2024-06-13T19:00:00Z",
+      "updated_at": "2024-06-13T19:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 44,
+    "fields": {
+      "post": 34,
+      "user": 3,
+      "content": "저도 곧 시작해보려고 합니다",
+      "created_at": "2024-09-25T00:00:00Z",
+      "updated_at": "2024-09-25T00:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 45,
+    "fields": {
+      "post": 70,
+      "user": 2,
+      "content": "질문 하나만 더 해도 될까요?",
+      "created_at": "2024-09-20T23:00:00Z",
+      "updated_at": "2024-09-20T23:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 46,
+    "fields": {
+      "post": 29,
+      "user": 1,
+      "content": "질문 하나만 더 해도 될까요?",
+      "created_at": "2024-07-11T19:00:00Z",
+      "updated_at": "2024-07-11T19:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 47,
+    "fields": {
+      "post": 54,
+      "user": 5,
+      "content": "같은 상황인데 힘이 나네요",
+      "created_at": "2024-08-27T04:00:00Z",
+      "updated_at": "2024-08-27T04:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 48,
+    "fields": {
+      "post": 30,
+      "user": 4,
+      "content": "저도 도움이 많이 됐어요",
+      "created_at": "2024-10-04T23:00:00Z",
+      "updated_at": "2024-10-04T23:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 49,
+    "fields": {
+      "post": 65,
+      "user": 3,
+      "content": "같은 상황인데 힘이 나네요",
+      "created_at": "2024-06-19T09:00:00Z",
+      "updated_at": "2024-06-19T09:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 50,
+    "fields": {
+      "post": 43,
+      "user": 1,
+      "content": "축하드려요!",
+      "created_at": "2024-07-13T20:00:00Z",
+      "updated_at": "2024-07-13T20:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 51,
+    "fields": {
+      "post": 12,
+      "user": 1,
+      "content": "정말 유익한 정보예요",
+      "created_at": "2024-09-29T18:00:00Z",
+      "updated_at": "2024-09-29T18:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 52,
+    "fields": {
+      "post": 58,
+      "user": 1,
+      "content": "꼭 한번 시도해보겠습니다",
+      "created_at": "2024-09-20T18:00:00Z",
+      "updated_at": "2024-09-20T18:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 53,
+    "fields": {
+      "post": 25,
+      "user": 5,
+      "content": "좋은 정보 감사합니다!",
+      "created_at": "2024-07-11T20:00:00Z",
+      "updated_at": "2024-07-11T20:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 54,
+    "fields": {
+      "post": 68,
+      "user": 5,
+      "content": "저도 해봐야겠어요",
+      "created_at": "2024-10-06T20:00:00Z",
+      "updated_at": "2024-10-06T20:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 55,
+    "fields": {
+      "post": 29,
+      "user": 2,
+      "content": "공유해주셔서 감사합니다",
+      "created_at": "2024-09-13T14:00:00Z",
+      "updated_at": "2024-09-13T14:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 56,
+    "fields": {
+      "post": 41,
+      "user": 2,
+      "content": "이런 정보를 찾고 있었어요",
+      "created_at": "2024-06-04T05:00:00Z",
+      "updated_at": "2024-06-04T05:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 57,
+    "fields": {
+      "post": 64,
+      "user": 4,
+      "content": "저도 비슷한 경험이 있어요",
+      "created_at": "2024-10-07T03:00:00Z",
+      "updated_at": "2024-10-07T03:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 58,
+    "fields": {
+      "post": 17,
+      "user": 2,
+      "content": "저도 해봐야겠어요",
+      "created_at": "2024-06-20T10:00:00Z",
+      "updated_at": "2024-06-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 77,
+    "fields": {
+      "user": 3,
+      "title": "Vue.js vs React 선택 고민 #1",
+      "content": "실무자분들의 조언이 필요합니다. 댓글 부탁드려요.",
+      "image": null,
+      "category": "question",
+      "view_count": 137,
+      "created_at": "2024-06-03T23:51:00Z",
+      "updated_at": "2024-06-03T23:51:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 78,
+    "fields": {
+      "user": 5,
+      "title": "연봉 협상 어떻게 하나요? #2",
+      "content": "실무자분들의 조언이 필요합니다. 댓글 부탁드려요.",
+      "image": null,
+      "category": "question",
+      "view_count": 56,
+      "created_at": "2024-06-05T05:52:00Z",
+      "updated_at": "2024-06-05T05:52:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 79,
+    "fields": {
+      "user": 5,
+      "title": "드디어 취업 성공했습니다! #3",
+      "content": "청년내일채움공제와 K-디지털 트레이닝 프로그램을 활용했고, 결과가 좋았습니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 131,
+      "created_at": "2024-06-07T12:31:00Z",
+      "updated_at": "2024-06-07T12:31:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 80,
+    "fields": {
+      "user": 2,
+      "title": "연봉 협상 어떻게 하나요? #4",
+      "content": "실무자분들의 조언이 필요합니다. 댓글 부탁드려요.",
+      "image": null,
+      "category": "question",
+      "view_count": 61,
+      "created_at": "2024-06-09T09:58:00Z",
+      "updated_at": "2024-06-09T09:58:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 81,
+    "fields": {
+      "user": 2,
+      "title": "취업 지원금 신청 방법 #5",
+      "content": "모르시는 분들을 위해 상세히 설명드립니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 149,
+      "created_at": "2024-06-11T14:57:00Z",
+      "updated_at": "2024-06-11T14:57:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 82,
+    "fields": {
+      "user": 1,
+      "title": "프론트엔드 학습 순서 #6",
+      "content": "직접 경험하고 정리한 내용입니다. 참고하세요.",
+      "image": null,
+      "category": "info",
+      "view_count": 56,
+      "created_at": "2024-06-13T06:53:00Z",
+      "updated_at": "2024-06-13T06:53:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 83,
+    "fields": {
+      "user": 3,
+      "title": "일자리 박람회 정보 #7",
+      "content": "직접 경험하고 정리한 내용입니다. 참고하세요.",
+      "image": null,
+      "category": "info",
+      "view_count": 181,
+      "created_at": "2024-06-15T13:15:00Z",
+      "updated_at": "2024-06-15T13:15:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 84,
+    "fields": {
+      "user": 4,
+      "title": "K-디지털 트레이닝 후기 #8",
+      "content": "신청 방법과 필요 서류, 주의사항 등을 정리했습니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 194,
+      "created_at": "2024-06-17T06:45:00Z",
+      "updated_at": "2024-06-17T06:45:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 85,
+    "fields": {
+      "user": 5,
+      "title": "청년취업아카데미 정보 #9",
+      "content": "신청 방법과 필요 서류, 주의사항 등을 정리했습니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 74,
+      "created_at": "2024-06-19T08:07:00Z",
+      "updated_at": "2024-06-19T08:07:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 86,
+    "fields": {
+      "user": 5,
+      "title": "포트폴리오 어떻게 만드나요? #10",
+      "content": "같은 고민 하시는 분들 계시면 의견 나눠요.",
+      "image": null,
+      "category": "question",
+      "view_count": 9,
+      "created_at": "2024-06-21T13:13:00Z",
+      "updated_at": "2024-06-21T13:13:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 87,
+    "fields": {
+      "user": 2,
+      "title": "취업 지원금 신청 방법 #11",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 160,
+      "created_at": "2024-06-23T14:40:00Z",
+      "updated_at": "2024-06-23T14:40:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 88,
+    "fields": {
+      "user": 1,
+      "title": "Docker 배포 문의 #12",
+      "content": "실무자분들의 조언이 필요합니다. 댓글 부탁드려요.",
+      "image": null,
+      "category": "question",
+      "view_count": 136,
+      "created_at": "2024-06-25T22:45:00Z",
+      "updated_at": "2024-06-25T22:45:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 89,
+    "fields": {
+      "user": 2,
+      "title": "6개월 만에 취업 성공! #13",
+      "content": "오랜 구직 활동 끝에 드디어 취업에 성공했습니다. 청년취업 정책과 교육 프로그램이 큰 도움이 되었어요.",
+      "image": null,
+      "category": "success",
+      "view_count": 196,
+      "created_at": "2024-06-27T20:41:00Z",
+      "updated_at": "2024-06-27T20:41:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 90,
+    "fields": {
+      "user": 2,
+      "title": "경력직 이직 성공 경험담 #14",
+      "content": "포기하지 않고 계속 노력한 결과 좋은 회사에 입사하게 되었습니다. 여러분도 힘내세요!",
+      "image": null,
+      "category": "success",
+      "view_count": 160,
+      "created_at": "2024-06-29T21:51:00Z",
+      "updated_at": "2024-06-29T21:51:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 91,
+    "fields": {
+      "user": 1,
+      "title": "이력서 작성 팁 부탁드립니다 #15",
+      "content": "이 부분이 가장 어렵네요. 어떻게 접근하면 좋을까요?",
+      "image": null,
+      "category": "question",
+      "view_count": 14,
+      "created_at": "2024-07-01T14:29:00Z",
+      "updated_at": "2024-07-01T14:29:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 92,
+    "fields": {
+      "user": 4,
+      "title": "첫 출근 후기 공유합니다 #16",
+      "content": "면접 준비하면서 이 커뮤니티에서 많은 도움 받았습니다. 감사합니다!",
+      "image": null,
+      "category": "success",
+      "view_count": 102,
+      "created_at": "2024-07-03T04:18:00Z",
+      "updated_at": "2024-07-03T04:18:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 93,
+    "fields": {
+      "user": 4,
+      "title": "무료 교육 프로그램 추천 #17",
+      "content": "신청 방법과 필요 서류, 주의사항 등을 정리했습니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 198,
+      "created_at": "2024-07-05T07:10:00Z",
+      "updated_at": "2024-07-05T07:10:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 94,
+    "fields": {
+      "user": 3,
+      "title": "6개월 만에 취업 성공! #18",
+      "content": "오랜 구직 활동 끝에 드디어 취업에 성공했습니다. 청년취업 정책과 교육 프로그램이 큰 도움이 되었어요.",
+      "image": null,
+      "category": "success",
+      "view_count": 111,
+      "created_at": "2024-07-07T19:53:00Z",
+      "updated_at": "2024-07-07T19:53:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 95,
+    "fields": {
+      "user": 3,
+      "title": "고용센터 이용 팁 #19",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 17,
+      "created_at": "2024-07-09T18:02:00Z",
+      "updated_at": "2024-07-09T18:02:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 96,
+    "fields": {
+      "user": 4,
+      "title": "자기소개서 피드백 요청 #20",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 15,
+      "created_at": "2024-07-11T18:40:00Z",
+      "updated_at": "2024-07-11T18:40:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 97,
+    "fields": {
+      "user": 3,
+      "title": "청년취업아카데미 정보 #21",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 186,
+      "created_at": "2024-07-13T09:45:00Z",
+      "updated_at": "2024-07-13T09:45:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 98,
+    "fields": {
+      "user": 3,
+      "title": "AWS 배포 질문 #22",
+      "content": "실무자분들의 조언이 필요합니다. 댓글 부탁드려요.",
+      "image": null,
+      "category": "question",
+      "view_count": 128,
+      "created_at": "2024-07-15T23:45:00Z",
+      "updated_at": "2024-07-15T23:45:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 99,
+    "fields": {
+      "user": 5,
+      "title": "무료 교육 프로그램 추천 #23",
+      "content": "직접 경험하고 정리한 내용입니다. 참고하세요.",
+      "image": null,
+      "category": "info",
+      "view_count": 32,
+      "created_at": "2024-07-17T05:11:00Z",
+      "updated_at": "2024-07-17T05:11:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 100,
+    "fields": {
+      "user": 4,
+      "title": "청년취업아카데미 정보 #24",
+      "content": "최근에 알게 된 유용한 정보 공유합니다. 도움이 되길 바래요.",
+      "image": null,
+      "category": "info",
+      "view_count": 143,
+      "created_at": "2024-07-19T07:22:00Z",
+      "updated_at": "2024-07-19T07:22:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 101,
+    "fields": {
+      "user": 3,
+      "title": "공기업 최종 합격 후기 #25",
+      "content": "청년내일채움공제와 K-디지털 트레이닝 프로그램을 활용했고, 결과가 좋았습니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 125,
+      "created_at": "2024-07-21T03:30:00Z",
+      "updated_at": "2024-07-21T03:30:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 102,
+    "fields": {
+      "user": 1,
+      "title": "Django REST API 질문 #26",
+      "content": "처음 준비하는데 어떤 점을 중점적으로 준비해야 할까요? 조언 부탁드립니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 37,
+      "created_at": "2024-07-23T20:31:00Z",
+      "updated_at": "2024-07-23T20:31:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 103,
+    "fields": {
+      "user": 2,
+      "title": "2024년 청년정책 정리 #27",
+      "content": "직접 경험하고 정리한 내용입니다. 참고하세요.",
+      "image": null,
+      "category": "info",
+      "view_count": 98,
+      "created_at": "2024-07-25T03:15:00Z",
+      "updated_at": "2024-07-25T03:15:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 104,
+    "fields": {
+      "user": 3,
+      "title": "인성면접 예상 질문 #28",
+      "content": "이 부분이 가장 어렵네요. 어떻게 접근하면 좋을까요?",
+      "image": null,
+      "category": "question",
+      "view_count": 79,
+      "created_at": "2024-07-27T15:54:00Z",
+      "updated_at": "2024-07-27T15:54:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 105,
+    "fields": {
+      "user": 5,
+      "title": "6개월 만에 취업 성공! #29",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 174,
+      "created_at": "2024-07-29T08:25:00Z",
+      "updated_at": "2024-07-29T08:25:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 106,
+    "fields": {
+      "user": 4,
+      "title": "취업 지원금 신청 방법 #30",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 48,
+      "created_at": "2024-07-31T19:01:00Z",
+      "updated_at": "2024-07-31T19:01:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 107,
+    "fields": {
+      "user": 1,
+      "title": "Docker 배포 문의 #31",
+      "content": "이 부분이 가장 어렵네요. 어떻게 접근하면 좋을까요?",
+      "image": null,
+      "category": "question",
+      "view_count": 115,
+      "created_at": "2024-08-02T06:03:00Z",
+      "updated_at": "2024-08-02T06:03:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 108,
+    "fields": {
+      "user": 3,
+      "title": "취업 지원금 신청 방법 #32",
+      "content": "신청 방법과 필요 서류, 주의사항 등을 정리했습니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 22,
+      "created_at": "2024-08-04T23:55:00Z",
+      "updated_at": "2024-08-04T23:55:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 109,
+    "fields": {
+      "user": 2,
+      "title": "경력직 이직 성공 경험담 #33",
+      "content": "청년내일채움공제와 K-디지털 트레이닝 프로그램을 활용했고, 결과가 좋았습니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 142,
+      "created_at": "2024-08-06T07:50:00Z",
+      "updated_at": "2024-08-06T07:50:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 110,
+    "fields": {
+      "user": 1,
+      "title": "스타트업 입사 후기 #34",
+      "content": "포기하지 않고 계속 노력한 결과 좋은 회사에 입사하게 되었습니다. 여러분도 힘내세요!",
+      "image": null,
+      "category": "success",
+      "view_count": 15,
+      "created_at": "2024-08-08T20:29:00Z",
+      "updated_at": "2024-08-08T20:29:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 111,
+    "fields": {
+      "user": 3,
+      "title": "드디어 취업 성공했습니다! #35",
+      "content": "오랜 구직 활동 끝에 드디어 취업에 성공했습니다. 청년취업 정책과 교육 프로그램이 큰 도움이 되었어요.",
+      "image": null,
+      "category": "success",
+      "view_count": 136,
+      "created_at": "2024-08-10T20:24:00Z",
+      "updated_at": "2024-08-10T20:24:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 112,
+    "fields": {
+      "user": 3,
+      "title": "청년취업아카데미 정보 #36",
+      "content": "신청 방법과 필요 서류, 주의사항 등을 정리했습니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 114,
+      "created_at": "2024-08-12T17:09:00Z",
+      "updated_at": "2024-08-12T17:09:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 113,
+    "fields": {
+      "user": 4,
+      "title": "청년내일채움공제 신청 후기 #37",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 89,
+      "created_at": "2024-08-14T14:59:00Z",
+      "updated_at": "2024-08-14T14:59:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 114,
+    "fields": {
+      "user": 2,
+      "title": "공기업 최종 합격 후기 #38",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 29,
+      "created_at": "2024-08-16T03:23:00Z",
+      "updated_at": "2024-08-16T03:23:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 115,
+    "fields": {
+      "user": 4,
+      "title": "온라인 면접 준비 질문 #39",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 76,
+      "created_at": "2024-08-18T03:31:00Z",
+      "updated_at": "2024-08-18T03:31:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 116,
+    "fields": {
+      "user": 3,
+      "title": "인성면접 예상 질문 #40",
+      "content": "처음 준비하는데 어떤 점을 중점적으로 준비해야 할까요? 조언 부탁드립니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 67,
+      "created_at": "2024-08-20T00:24:00Z",
+      "updated_at": "2024-08-20T00:24:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 117,
+    "fields": {
+      "user": 3,
+      "title": "Django REST API 질문 #41",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 179,
+      "created_at": "2024-08-22T22:33:00Z",
+      "updated_at": "2024-08-22T22:33:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 118,
+    "fields": {
+      "user": 2,
+      "title": "K-디지털 트레이닝 후기 #42",
+      "content": "최근에 알게 된 유용한 정보 공유합니다. 도움이 되길 바래요.",
+      "image": null,
+      "category": "info",
+      "view_count": 2,
+      "created_at": "2024-08-24T00:15:00Z",
+      "updated_at": "2024-08-24T00:15:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 119,
+    "fields": {
+      "user": 5,
+      "title": "이력서 작성 팁 부탁드립니다 #43",
+      "content": "이 부분이 가장 어렵네요. 어떻게 접근하면 좋을까요?",
+      "image": null,
+      "category": "question",
+      "view_count": 107,
+      "created_at": "2024-08-26T17:24:00Z",
+      "updated_at": "2024-08-26T17:24:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 120,
+    "fields": {
+      "user": 5,
+      "title": "청년내일채움공제 신청 후기 #44",
+      "content": "신청 방법과 필요 서류, 주의사항 등을 정리했습니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 146,
+      "created_at": "2024-08-28T12:13:00Z",
+      "updated_at": "2024-08-28T12:13:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 121,
+    "fields": {
+      "user": 1,
+      "title": "청년정책 덕분에 취업했어요 #45",
+      "content": "면접 준비하면서 이 커뮤니티에서 많은 도움 받았습니다. 감사합니다!",
+      "image": null,
+      "category": "success",
+      "view_count": 23,
+      "created_at": "2024-08-30T23:43:00Z",
+      "updated_at": "2024-08-30T23:43:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 122,
+    "fields": {
+      "user": 4,
+      "title": "스타트업 입사 후기 #46",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 32,
+      "created_at": "2024-09-01T20:28:00Z",
+      "updated_at": "2024-09-01T20:28:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 123,
+    "fields": {
+      "user": 2,
+      "title": "대기업 최종 합격! #47",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 104,
+      "created_at": "2024-09-03T18:26:00Z",
+      "updated_at": "2024-09-03T18:26:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 124,
+    "fields": {
+      "user": 3,
+      "title": "K-디지털 트레이닝 후기 #48",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 96,
+      "created_at": "2024-09-05T15:27:00Z",
+      "updated_at": "2024-09-05T15:27:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 125,
+    "fields": {
+      "user": 5,
+      "title": "면접 준비 어떻게 하셨나요? #49",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 89,
+      "created_at": "2024-09-07T20:12:00Z",
+      "updated_at": "2024-09-07T20:12:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 126,
+    "fields": {
+      "user": 3,
+      "title": "코딩테스트 준비 자료 #50",
+      "content": "최근에 알게 된 유용한 정보 공유합니다. 도움이 되길 바래요.",
+      "image": null,
+      "category": "info",
+      "view_count": 136,
+      "created_at": "2024-09-09T15:17:00Z",
+      "updated_at": "2024-09-09T15:17:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 127,
+    "fields": {
+      "user": 1,
+      "title": "6개월 만에 취업 성공! #51",
+      "content": "면접 준비하면서 이 커뮤니티에서 많은 도움 받았습니다. 감사합니다!",
+      "image": null,
+      "category": "success",
+      "view_count": 180,
+      "created_at": "2024-09-11T07:08:00Z",
+      "updated_at": "2024-09-11T07:08:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 128,
+    "fields": {
+      "user": 5,
+      "title": "2024년 청년정책 정리 #52",
+      "content": "모르시는 분들을 위해 상세히 설명드립니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 24,
+      "created_at": "2024-09-13T16:18:00Z",
+      "updated_at": "2024-09-13T16:18:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 129,
+    "fields": {
+      "user": 5,
+      "title": "청년수당 신청 가이드 #53",
+      "content": "모르시는 분들을 위해 상세히 설명드립니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 174,
+      "created_at": "2024-09-15T11:59:00Z",
+      "updated_at": "2024-09-15T11:59:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 130,
+    "fields": {
+      "user": 3,
+      "title": "포트폴리오 어떻게 만드나요? #54",
+      "content": "실무자분들의 조언이 필요합니다. 댓글 부탁드려요.",
+      "image": null,
+      "category": "question",
+      "view_count": 90,
+      "created_at": "2024-09-17T19:43:00Z",
+      "updated_at": "2024-09-17T19:43:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 131,
+    "fields": {
+      "user": 1,
+      "title": "6개월 만에 취업 성공! #55",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 5,
+      "created_at": "2024-09-19T00:05:00Z",
+      "updated_at": "2024-09-19T00:05:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 132,
+    "fields": {
+      "user": 5,
+      "title": "청년수당 신청 가이드 #56",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 197,
+      "created_at": "2024-09-21T14:53:00Z",
+      "updated_at": "2024-09-21T14:53:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 133,
+    "fields": {
+      "user": 1,
+      "title": "풀스택 개발자 되는 법 #57",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 125,
+      "created_at": "2024-09-23T22:26:00Z",
+      "updated_at": "2024-09-23T22:26:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 134,
+    "fields": {
+      "user": 3,
+      "title": "드디어 취업 성공했습니다! #58",
+      "content": "면접 준비하면서 이 커뮤니티에서 많은 도움 받았습니다. 감사합니다!",
+      "image": null,
+      "category": "success",
+      "view_count": 99,
+      "created_at": "2024-09-25T14:28:00Z",
+      "updated_at": "2024-09-25T14:28:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 135,
+    "fields": {
+      "user": 4,
+      "title": "첫 출근 후기 공유합니다 #59",
+      "content": "포기하지 않고 계속 노력한 결과 좋은 회사에 입사하게 되었습니다. 여러분도 힘내세요!",
+      "image": null,
+      "category": "success",
+      "view_count": 142,
+      "created_at": "2024-09-27T12:44:00Z",
+      "updated_at": "2024-09-27T12:44:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 136,
+    "fields": {
+      "user": 3,
+      "title": "대기업 최종 합격! #60",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 181,
+      "created_at": "2024-09-29T22:38:00Z",
+      "updated_at": "2024-09-29T22:38:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 137,
+    "fields": {
+      "user": 4,
+      "title": "포트폴리오 어떻게 만드나요? #61",
+      "content": "같은 고민 하시는 분들 계시면 의견 나눠요.",
+      "image": null,
+      "category": "question",
+      "view_count": 150,
+      "created_at": "2024-10-01T10:52:00Z",
+      "updated_at": "2024-10-01T10:52:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 138,
+    "fields": {
+      "user": 5,
+      "title": "Vue.js vs React 선택 고민 #62",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 48,
+      "created_at": "2024-10-03T17:37:00Z",
+      "updated_at": "2024-10-03T17:37:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 139,
+    "fields": {
+      "user": 3,
+      "title": "6개월 만에 취업 성공! #63",
+      "content": "포기하지 않고 계속 노력한 결과 좋은 회사에 입사하게 되었습니다. 여러분도 힘내세요!",
+      "image": null,
+      "category": "success",
+      "view_count": 120,
+      "created_at": "2024-10-05T20:46:00Z",
+      "updated_at": "2024-10-05T20:46:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 140,
+    "fields": {
+      "user": 5,
+      "title": "공기업 최종 합격 후기 #64",
+      "content": "처음에는 막막했지만 단계별로 준비하니 성공할 수 있었어요. 경험 공유합니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 165,
+      "created_at": "2024-10-07T04:14:00Z",
+      "updated_at": "2024-10-07T04:14:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 141,
+    "fields": {
+      "user": 1,
+      "title": "6개월 만에 취업 성공! #65",
+      "content": "청년내일채움공제와 K-디지털 트레이닝 프로그램을 활용했고, 결과가 좋았습니다.",
+      "image": null,
+      "category": "success",
+      "view_count": 98,
+      "created_at": "2024-10-09T12:32:00Z",
+      "updated_at": "2024-10-09T12:32:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 142,
+    "fields": {
+      "user": 3,
+      "title": "Git 사용법 문의 #66",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 125,
+      "created_at": "2024-10-11T23:05:00Z",
+      "updated_at": "2024-10-11T23:05:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 143,
+    "fields": {
+      "user": 4,
+      "title": "AWS 배포 질문 #67",
+      "content": "관련 자료나 경험담 공유해주시면 감사하겠습니다.",
+      "image": null,
+      "category": "question",
+      "view_count": 49,
+      "created_at": "2024-10-13T03:15:00Z",
+      "updated_at": "2024-10-13T03:15:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 144,
+    "fields": {
+      "user": 5,
+      "title": "경력 기술서 작성법 #68",
+      "content": "같은 고민 하시는 분들 계시면 의견 나눠요.",
+      "image": null,
+      "category": "question",
+      "view_count": 197,
+      "created_at": "2024-10-15T03:28:00Z",
+      "updated_at": "2024-10-15T03:28:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 145,
+    "fields": {
+      "user": 4,
+      "title": "취업 지원금 신청 방법 #69",
+      "content": "직접 경험하고 정리한 내용입니다. 참고하세요.",
+      "image": null,
+      "category": "info",
+      "view_count": 32,
+      "created_at": "2024-10-17T21:01:00Z",
+      "updated_at": "2024-10-17T21:01:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 146,
+    "fields": {
+      "user": 5,
+      "title": "청년취업아카데미 정보 #70",
+      "content": "이번에 새로 알게된 정보인데 많은 분들이 모르시는 것 같아 공유합니다.",
+      "image": null,
+      "category": "info",
+      "view_count": 175,
+      "created_at": "2024-10-19T02:22:00Z",
+      "updated_at": "2024-10-19T02:22:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 59,
+    "fields": {
+      "post": 138,
+      "user": 1,
+      "content": "저도 해봐야겠어요",
+      "created_at": "2024-09-02T07:00:00Z",
+      "updated_at": "2024-09-02T07:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 60,
+    "fields": {
+      "post": 39,
+      "user": 1,
+      "content": "질문 하나만 더 해도 될까요?",
+      "created_at": "2024-06-23T23:00:00Z",
+      "updated_at": "2024-06-23T23:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 61,
+    "fields": {
+      "post": 26,
+      "user": 3,
+      "content": "화이팅입니다!",
+      "created_at": "2024-06-22T00:00:00Z",
+      "updated_at": "2024-06-22T00:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 62,
+    "fields": {
+      "post": 40,
+      "user": 4,
+      "content": "축하드려요!",
+      "created_at": "2024-10-17T10:00:00Z",
+      "updated_at": "2024-10-17T10:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 63,
+    "fields": {
+      "post": 82,
+      "user": 1,
+      "content": "화이팅입니다!",
+      "created_at": "2024-09-02T03:00:00Z",
+      "updated_at": "2024-09-02T03:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 64,
+    "fields": {
+      "post": 116,
+      "user": 3,
+      "content": "저도 도움이 많이 됐어요",
+      "created_at": "2024-10-19T01:00:00Z",
+      "updated_at": "2024-10-19T01:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 65,
+    "fields": {
+      "post": 103,
+      "user": 1,
+      "content": "이런 정보를 찾고 있었어요",
+      "created_at": "2024-09-14T17:00:00Z",
+      "updated_at": "2024-09-14T17:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 66,
+    "fields": {
+      "post": 136,
+      "user": 3,
+      "content": "꼭 한번 시도해보겠습니다",
+      "created_at": "2024-10-19T23:00:00Z",
+      "updated_at": "2024-10-19T23:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 67,
+    "fields": {
+      "post": 81,
+      "user": 3,
+      "content": "유용한 내용이네요",
+      "created_at": "2024-07-31T17:00:00Z",
+      "updated_at": "2024-07-31T17:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 68,
+    "fields": {
+      "post": 102,
+      "user": 1,
+      "content": "질문 하나만 더 해도 될까요?",
+      "created_at": "2024-06-24T16:00:00Z",
+      "updated_at": "2024-06-24T16:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 69,
+    "fields": {
+      "post": 70,
+      "user": 5,
+      "content": "대단하시네요",
+      "created_at": "2024-06-04T00:00:00Z",
+      "updated_at": "2024-06-04T00:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 70,
+    "fields": {
+      "post": 102,
+      "user": 1,
+      "content": "저도 곧 시작해보려고 합니다",
+      "created_at": "2024-08-19T09:00:00Z",
+      "updated_at": "2024-08-19T09:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 71,
+    "fields": {
+      "post": 144,
+      "user": 1,
+      "content": "축하드려요!",
+      "created_at": "2024-10-05T01:00:00Z",
+      "updated_at": "2024-10-05T01:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 72,
+    "fields": {
+      "post": 27,
+      "user": 4,
+      "content": "꼭 한번 시도해보겠습니다",
+      "created_at": "2024-09-01T00:00:00Z",
+      "updated_at": "2024-09-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 73,
+    "fields": {
+      "post": 61,
+      "user": 4,
+      "content": "저도 해봐야겠어요",
+      "created_at": "2024-07-05T18:00:00Z",
+      "updated_at": "2024-07-05T18:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 74,
+    "fields": {
+      "post": 20,
+      "user": 3,
+      "content": "완전 공감합니다",
+      "created_at": "2024-08-07T11:00:00Z",
+      "updated_at": "2024-08-07T11:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 75,
+    "fields": {
+      "post": 53,
+      "user": 4,
+      "content": "질문 하나만 더 해도 될까요?",
+      "created_at": "2024-09-19T22:00:00Z",
+      "updated_at": "2024-09-19T22:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 76,
+    "fields": {
+      "post": 129,
+      "user": 2,
+      "content": "참고할게요",
+      "created_at": "2024-07-31T14:00:00Z",
+      "updated_at": "2024-07-31T14:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 77,
+    "fields": {
+      "post": 18,
+      "user": 1,
+      "content": "저도 해봐야겠어요",
+      "created_at": "2024-08-22T03:00:00Z",
+      "updated_at": "2024-08-22T03:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 78,
+    "fields": {
+      "post": 134,
+      "user": 1,
+      "content": "화이팅입니다!",
+      "created_at": "2024-08-06T04:00:00Z",
+      "updated_at": "2024-08-06T04:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 79,
+    "fields": {
+      "post": 41,
+      "user": 3,
+      "content": "이 부분이 중요한 것 같아요",
+      "created_at": "2024-09-29T17:00:00Z",
+      "updated_at": "2024-09-29T17:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 80,
+    "fields": {
+      "post": 144,
+      "user": 2,
+      "content": "실제로 도움이 많이 될 것 같습니다",
+      "created_at": "2024-08-25T08:00:00Z",
+      "updated_at": "2024-08-25T08:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 81,
+    "fields": {
+      "post": 42,
+      "user": 3,
+      "content": "축하드려요!",
+      "created_at": "2024-07-02T18:00:00Z",
+      "updated_at": "2024-07-02T18:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 82,
+    "fields": {
+      "post": 27,
+      "user": 3,
+      "content": "축하드려요!",
+      "created_at": "2024-07-23T17:00:00Z",
+      "updated_at": "2024-07-23T17:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 83,
+    "fields": {
+      "post": 81,
+      "user": 3,
+      "content": "참고할게요",
+      "created_at": "2024-07-30T15:00:00Z",
+      "updated_at": "2024-07-30T15:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 84,
+    "fields": {
+      "post": 72,
+      "user": 4,
+      "content": "참고할게요",
+      "created_at": "2024-10-14T06:00:00Z",
+      "updated_at": "2024-10-14T06:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 85,
+    "fields": {
+      "post": 114,
+      "user": 4,
+      "content": "같은 상황인데 힘이 나네요",
+      "created_at": "2024-06-11T23:00:00Z",
+      "updated_at": "2024-06-11T23:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 86,
+    "fields": {
+      "post": 106,
+      "user": 5,
+      "content": "유용한 내용이네요",
+      "created_at": "2024-07-07T06:00:00Z",
+      "updated_at": "2024-07-07T06:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 87,
+    "fields": {
+      "post": 53,
+      "user": 3,
+      "content": "좋은 정보 감사합니다!",
+      "created_at": "2024-07-20T00:00:00Z",
+      "updated_at": "2024-07-20T00:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 88,
+    "fields": {
+      "post": 129,
+      "user": 5,
+      "content": "좋은 정보 감사합니다!",
+      "created_at": "2024-07-19T19:00:00Z",
+      "updated_at": "2024-07-19T19:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 89,
+    "fields": {
+      "post": 109,
+      "user": 5,
+      "content": "꼭 한번 시도해보겠습니다",
+      "created_at": "2024-09-05T06:00:00Z",
+      "updated_at": "2024-09-05T06:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 90,
+    "fields": {
+      "post": 106,
+      "user": 5,
+      "content": "축하드려요!",
+      "created_at": "2024-08-31T08:00:00Z",
+      "updated_at": "2024-08-31T08:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 91,
+    "fields": {
+      "post": 31,
+      "user": 2,
+      "content": "꼭 한번 시도해보겠습니다",
+      "created_at": "2024-10-09T21:00:00Z",
+      "updated_at": "2024-10-09T21:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 92,
+    "fields": {
+      "post": 117,
+      "user": 3,
+      "content": "화이팅입니다!",
+      "created_at": "2024-07-15T17:00:00Z",
+      "updated_at": "2024-07-15T17:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 93,
+    "fields": {
+      "post": 48,
+      "user": 2,
+      "content": "저도 도움이 많이 됐어요",
+      "created_at": "2024-07-02T06:00:00Z",
+      "updated_at": "2024-07-02T06:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 94,
+    "fields": {
+      "post": 132,
+      "user": 2,
+      "content": "실제로 도움이 많이 될 것 같습니다",
+      "created_at": "2024-06-14T13:00:00Z",
+      "updated_at": "2024-06-14T13:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 95,
+    "fields": {
+      "post": 103,
+      "user": 1,
+      "content": "이런 정보를 찾고 있었어요",
+      "created_at": "2024-09-08T13:00:00Z",
+      "updated_at": "2024-09-08T13:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 96,
+    "fields": {
+      "post": 41,
+      "user": 5,
+      "content": "공유해주셔서 감사합니다",
+      "created_at": "2024-09-11T09:00:00Z",
+      "updated_at": "2024-09-11T09:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 97,
+    "fields": {
+      "post": 14,
+      "user": 4,
+      "content": "저도 곧 시작해보려고 합니다",
+      "created_at": "2024-08-01T10:00:00Z",
+      "updated_at": "2024-08-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 98,
+    "fields": {
+      "post": 140,
+      "user": 2,
+      "content": "화이팅입니다!",
+      "created_at": "2024-08-04T06:00:00Z",
+      "updated_at": "2024-08-04T06:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 99,
+    "fields": {
+      "post": 53,
+      "user": 5,
+      "content": "저도 해봐야겠어요",
+      "created_at": "2024-09-27T10:00:00Z",
+      "updated_at": "2024-09-27T10:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 100,
+    "fields": {
+      "post": 139,
+      "user": 1,
+      "content": "저도 도움이 많이 됐어요",
+      "created_at": "2024-09-19T17:00:00Z",
+      "updated_at": "2024-09-19T17:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 101,
+    "fields": {
+      "post": 141,
+      "user": 2,
+      "content": "대단하시네요",
+      "created_at": "2024-09-19T04:00:00Z",
+      "updated_at": "2024-09-19T04:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 102,
+    "fields": {
+      "post": 88,
+      "user": 2,
+      "content": "혹시 더 자세히 설명해주실 수 있나요?",
+      "created_at": "2024-08-13T16:00:00Z",
+      "updated_at": "2024-08-13T16:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 103,
+    "fields": {
+      "post": 53,
+      "user": 4,
+      "content": "실제로 도움이 많이 될 것 같습니다",
+      "created_at": "2024-06-23T12:00:00Z",
+      "updated_at": "2024-06-23T12:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 104,
+    "fields": {
+      "post": 128,
+      "user": 1,
+      "content": "공유해주셔서 감사합니다",
+      "created_at": "2024-10-13T23:00:00Z",
+      "updated_at": "2024-10-13T23:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 105,
+    "fields": {
+      "post": 128,
+      "user": 1,
+      "content": "저도 도움이 많이 됐어요",
+      "created_at": "2024-07-12T17:00:00Z",
+      "updated_at": "2024-07-12T17:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 106,
+    "fields": {
+      "post": 9,
+      "user": 1,
+      "content": "유용한 내용이네요",
+      "created_at": "2024-07-03T07:00:00Z",
+      "updated_at": "2024-07-03T07:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 107,
+    "fields": {
+      "post": 124,
+      "user": 3,
+      "content": "저도 비슷한 경험이 있어요",
+      "created_at": "2024-07-07T07:00:00Z",
+      "updated_at": "2024-07-07T07:00:00Z"
+    }
+  },
+  {
+    "model": "community.comment",
+    "pk": 108,
+    "fields": {
+      "post": 124,
+      "user": 1,
+      "content": "같은 상황인데 힘이 나네요",
+      "created_at": "2024-10-19T20:00:00Z",
+      "updated_at": "2024-10-19T20:00:00Z"
+    }
+  }
+]

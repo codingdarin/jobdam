@@ -1,0 +1,197 @@
+[
+  {
+    "model": "community.post",
+    "pk": 147,
+    "fields": {
+      "user": 2,
+      "title": "오늘 면접 보고 왔는데 너무 떨렸어요 ㅠㅠ",
+      "content": "첫 면접이라 긴장 엄청 했네요... 준비한 거 절반도 못 말한 것 같아요. 다음엔 더 잘하고 싶은데 면접 긴장 푸는 팁 있으신가요?",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-22T15:30:00Z",
+      "updated_at": "2024-12-22T15:30:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 148,
+    "fields": {
+      "user": 3,
+      "title": "점심에 뭐 먹을지 고민 중...",
+      "content": "근처 식당 다 가봤는데 오늘은 뭐 먹을까요? 여러분은 오늘 점심 뭐 드셨어요? 추천 좀 해주세요 ㅎㅎ",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-22T11:45:00Z",
+      "updated_at": "2024-12-22T11:45:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 149,
+    "fields": {
+      "user": 5,
+      "title": "취업 준비하면서 운동도 같이 하시는 분?",
+      "content": "요즘 앉아서 서류 작성하고 코딩하다 보니 체력이 너무 떨어지는 것 같아요. 퇴근 후에 헬스 시작했는데 확실히 기분이 좋아지네요. 여러분은 어떤 운동 하시나요?",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-21T19:20:00Z",
+      "updated_at": "2024-12-21T19:20:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 150,
+    "fields": {
+      "user": 4,
+      "title": "커피 한 잔의 여유...",
+      "content": "서류 작성하다가 잠깐 쉬는 시간. 카페에서 아아 한 잔 마시면서 잠깐 힐링하고 갑니다~ 여러분은 선호하는 음료 있으세요?",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-21T14:00:00Z",
+      "updated_at": "2024-12-21T14:00:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 151,
+    "fields": {
+      "user": 6,
+      "title": "비 오는 날엔 취준도 우울해지네요",
+      "content": "날씨가 흐리니까 기분까지 다운되는 것 같아요 ㅠㅠ 이럴 때 여러분은 어떻게 기분 전환하시나요? 좋은 방법 있으면 공유해주세요!",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-20T16:30:00Z",
+      "updated_at": "2024-12-20T16:30:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 152,
+    "fields": {
+      "user": 2,
+      "title": "주말에 뭐하고 보내세요?",
+      "content": "평일엔 취준에 집중하다 보니 주말엔 푹 쉬고 싶은데, 너무 늘어져도 월요일이 힘들더라고요. 여러분은 주말에 어떻게 보내시나요?",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-20T10:15:00Z",
+      "updated_at": "2024-12-20T10:15:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 153,
+    "fields": {
+      "user": 5,
+      "title": "스터디 카페 vs 집 vs 도서관, 어디서 공부하세요?",
+      "content": "저는 집에서 하면 집중이 안 돼서 스터디 카페 다니는데, 돈이 좀 들더라고요. 도서관은 자리가 없고... 여러분은 주로 어디서 취준하시나요?",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-19T13:45:00Z",
+      "updated_at": "2024-12-19T13:45:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 154,
+    "fields": {
+      "user": 3,
+      "title": "드디어 금요일이다!!! 🎉",
+      "content": "이번 주도 고생 많으셨어요! 주말 잘 쉬시고 다음 주도 화이팅입니다! 여러분 모두 좋은 결과 있으시길 바랍니다 ㅎㅎ",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-19T18:00:00Z",
+      "updated_at": "2024-12-19T18:00:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 155,
+    "fields": {
+      "user": 1,
+      "title": "요즘 보는 드라마나 예능 있으세요?",
+      "content": "쉬는 시간에 볼 만한 가벼운 예능 추천해주세요! 요즘 스트레스 받을 일이 많아서 웃으면서 볼 수 있는 거 찾고 있어요 ㅎㅎ",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-18T20:30:00Z",
+      "updated_at": "2024-12-18T20:30:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 156,
+    "fields": {
+      "user": 5,
+      "title": "오늘 하루도 수고하셨습니다!",
+      "content": "저녁 먹고 쉬다가 문득 생각나서 글 남겨요. 취준하시는 분들, 재취업 준비하시는 분들 모두 힘내세요! 우리 모두 꼭 좋은 결과 있을 거예요 💪",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-18T21:00:00Z",
+      "updated_at": "2024-12-18T21:00:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 157,
+    "fields": {
+      "user": 4,
+      "title": "겨울이라 손발이 너무 시려요...",
+      "content": "집에서 공부하는데 난방을 켜도 손발이 시리네요 ㅠㅠ 핫팩이랑 따뜻한 차 마시면서 버티고 있어요. 겨울 취준 꿀팁 있으신가요?",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-17T11:20:00Z",
+      "updated_at": "2024-12-17T11:20:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 158,
+    "fields": {
+      "user": 6,
+      "title": "취준하면서 취미 생활 하시는 분?",
+      "content": "저는 요즘 그림 그리기 시작했어요. 스트레스 해소에 도움이 되더라고요. 여러분은 어떤 취미 생활 하시나요?",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-16T16:00:00Z",
+      "updated_at": "2024-12-16T16:00:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 159,
+    "fields": {
+      "user": 4,
+      "title": "오늘 날씨 진짜 좋네요!",
+      "content": "하늘 맑고 햇살 따뜻한 날씨 ☀️ 이런 날엔 밖에서 산책하면서 기분 전환하기 딱 좋은 것 같아요. 여러분도 잠깐 밖에 나가보세요!",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-15T12:30:00Z",
+      "updated_at": "2024-12-15T12:30:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 160,
+    "fields": {
+      "user": 2,
+      "title": "야식 참기 힘들어요 ㅠㅠ",
+      "content": "밤늦게까지 서류 작성하다 보면 야식 먹고 싶어지는데... 참아야 하는 걸 알지만 너무 힘들어요. 다들 야식 참으시나요?",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-14T23:45:00Z",
+      "updated_at": "2024-12-14T23:45:00Z"
+    }
+  },
+  {
+    "model": "community.post",
+    "pk": 161,
+    "fields": {
+      "user": 3,
+      "title": "오늘의 동기부여 한 마디!",
+      "content": "\"포기하지 않는 한 실패는 없다\" 오늘 본 명언인데 마음에 와닿아서 공유해요. 다들 힘내시고 좋은 하루 보내세요! 😊",
+      "image": null,
+      "category": "review",
+      "created_at": "2024-12-13T09:00:00Z",
+      "updated_at": "2024-12-13T09:00:00Z"
+    }
+  }
+]
